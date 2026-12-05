@@ -1,19 +1,19 @@
 {
   "plugins": {
     "artio.nvim": {
-      "rev": "7f5ff3293c02def403ae820b752fa61d8ff92c76",
+      "rev": "ebf5ed35bf17babeee20b04129ce60a382214687",
       "src": "https://codeberg.org/comfysage/artio.nvim"
     },
     "conform.nvim": {
-      "rev": "619363c30309d29ffa631e67c8183f2a72caa373",
+      "rev": "3b3a6a296e1bb25ae31d7f41db53be7913a3ed82",
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "conjure": {
-      "rev": "16b436c0124dae26250986fd4e660529d6bb14f0",
+      "rev": "f01c94468247439b6b1067560a9a3e19e96e06d5",
       "src": "https://github.com/olical/conjure"
     },
     "gruvbox": {
-      "rev": "5d15b2765f59754d7ac263c88a0f6e3e58124951",
+      "rev": "ef8864bb42bf244f0295d1c5a403b27e3d139695",
       "src": "https://github.com/morhetz/gruvbox"
     },
     "gruvbox-material": {
@@ -21,7 +21,7 @@
       "src": "https://github.com/sainnhe/gruvbox-material"
     },
     "indent-blankline.nvim": {
-      "rev": "d28a3f70721c79e3c5f6693057ae929f3d9c0a03",
+      "rev": "241f445e6b6e71880a5c535d450e36d9e85c9f61",
       "src": "https://github.com/lukas-reineke/indent-blankline.nvim"
     },
     "janet.vim": {
@@ -33,39 +33,39 @@
       "src": "https://github.com/rebelot/kanagawa.nvim"
     },
     "mini.base16": {
-      "rev": "d5f7b0db4559eb14c1c6c9e88aae95b9a79df408",
+      "rev": "1a3f3ccd1a6b9b924093df442b806cbe95f9666b",
       "src": "https://github.com/nvim-mini/mini.base16"
     },
     "mini.icons": {
-      "rev": "98faae31e9be1cc054ae63485e58ceb185efcad0",
+      "rev": "5d58117d176c133f4cb5585ec8cb3450881c89a0",
       "src": "https://github.com/nvim-mini/mini.icons"
     },
     "mini.nvim": {
-      "rev": "a35f08f63b73f0ffac045cd175fb2a22e167c39c",
+      "rev": "41f859362ec0a777e7510cb9e9540c1baa3b171a",
       "src": "https://github.com/echasnovski/mini.nvim"
     },
     "mini.pick": {
-      "rev": "04e73ab07222508361095bb6e27621b315e6b9f1",
+      "rev": "da1e0a2ffc88e25a69261624668f11b48268146b",
       "src": "https://github.com/nvim-mini/mini.pick"
     },
     "mini.statusline": {
-      "rev": "127997ebef7ef632161203b960c5ef9d158f4810",
+      "rev": "5b71f198cf3a2039d1786362274316841379b665",
       "src": "git@github.com:echasnovski/mini.statusline"
     },
     "minibuffer.nvim": {
-      "rev": "ecec4fa9c0c1cb767b5c83c5351e252725dd582a",
+      "rev": "d4f5e69bf2baf33dfcee57613d4bf78f0702c4e5",
       "src": "https://github.com/simifalaye/minibuffer.nvim.git"
     },
     "modus-themes.nvim": {
-      "rev": "17a64464c27c1be605adca13dbe48f2f402fe107",
+      "rev": "15ffb5ab6a12f72ee1e8393fe5810d5317da2d3e",
       "src": "https://github.com/miikanissi/modus-themes.nvim"
     },
     "nfnl": {
-      "rev": "ac0177c5549df7abba7a19554c18a7765386c894",
+      "rev": "7a4ba217167fee57e9bf175405636ced49aa9f83",
       "src": "https://github.com/olical/nfnl"
     },
     "nvim-autopairs": {
-      "rev": "7b9923abad60b903ece7c52940e1321d39eccc79",
+      "rev": "3172f40c16563db871a58f20d205c710ad782311",
       "src": "https://github.com/windwp/nvim-autopairs"
     },
     "nvim-fzy": {
@@ -73,11 +73,11 @@
       "src": "https://codeberg.org/mfussenegger/nvim-fzy"
     },
     "nvim-lint": {
-      "rev": "a219b2c9e5b4765e5c845aba119dad55806fcaf1",
+      "rev": "6bf29b9dbdad60b38b489b23309c22ba6d4c915a",
       "src": "git@github.com:mfussenegger/nvim-lint"
     },
     "nvim-lspconfig": {
-      "rev": "b89138d9af0a96e6048e202a15765fc6b6416bd4",
+      "rev": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "nvim-paredit": {
@@ -89,12 +89,12 @@
       "src": "https://github.com/gpanders/nvim-parinfer"
     },
     "nvim-treesitter": {
-      "rev": "7248feaca45e4d944591497964bc19afa89ad1c6",
+      "rev": "d3b72927d068ca6d30a7e2abf2eea660a14414a9",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter",
       "version": "'main'"
     },
     "oil.nvim": {
-      "rev": "b73018b75affd13fa38e2fc94ef753b465f770d7",
+      "rev": "b01b38ee78db96404c139f6c8f50a44be55fe66e",
       "src": "https://github.com/stevearc/oil.nvim"
     },
     "parpar.nvim": {
@@ -102,11 +102,11 @@
       "src": "https://github.com/dundalek/parpar.nvim"
     },
     "tree-sitter-manager.nvim": {
-      "rev": "09e3a321eea8100cacd2e759c3a6c9d350295fab",
+      "rev": "81d83444d3ad56f613b70510a54313b44963a868",
       "src": "https://github.com/romus204/tree-sitter-manager.nvim"
     },
     "vim-moonfly-colors": {
-      "rev": "261664f92ed51cf0c077555b2d4b2530307eac17",
+      "rev": "2c883835f5b7b380a0a9e80695c420f7efebdfe4",
       "src": "https://github.com/bluz71/vim-moonfly-colors"
     },
     "vim-rails": {
@@ -114,7 +114,7 @@
       "src": "https://github.com/tpope/vim-rails"
     },
     "vim-sexp": {
-      "rev": "1bf50921308f0188d1c1ecf8a712cc72ab2775e5",
+      "rev": "b2ff4532c5913f539fe96fd8425e0e150ab21997",
       "src": "https://github.com/guns/vim-sexp"
     },
     "vim-sexp-mappings-for-regular-people": {
@@ -122,11 +122,11 @@
       "src": "https://github.com/tpope/vim-sexp-mappings-for-regular-people"
     },
     "vim-slime": {
-      "rev": "2cfdc3b24e7ebaa64f5a1a04b00555600c622b79",
+      "rev": "375999b91aa9bd227350140d4aedc6d2ff8554ac",
       "src": "https://github.com/jpalardy/vim-slime"
     },
     "zig.vim": {
-      "rev": "61109e5166f2bdb7578493a0220a92c43627fc82",
+      "rev": "73c2ffe85081993017efcee4d22d623eb0a6bc32",
       "src": "https://codeberg.org/ziglang/zig.vim"
     }
   }
