@@ -114,6 +114,7 @@
                   :formatters_by_ft {:ruby [:rubocop]
                                      :eruby [:erb_format]
                                      :css [:biome]
+                                     :html [:biome]
                                      :python [:black]
                                      :c [:clang_format]
                                      :cpp [:clang_format]
