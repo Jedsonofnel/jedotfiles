@@ -115,7 +115,7 @@ setkmap_n("<leader>lr", ":lsp restart<CR>")
 -- Formatting keymap
 setkmap_n("<leader>lf", function()
     local conform = require("conform")
-    return conform.format({ timeout_ms = 1000 })
+    return conform.format({ timeout_ms = 2000 })
 end)
 
 -- Formatter setup
