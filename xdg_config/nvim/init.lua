@@ -188,4 +188,4 @@ end
 vim.g.zig_fmt_autosave = 0
 
 -- Colourscheme
-return vim.cmd.colorscheme("catppuccin-frappe")
+return vim.cmd.colorscheme("catppuccin-mocha")
